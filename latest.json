@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/jUVQ262TBa",
-  "note": "v3.6 修入口点到帖子里；点错自动退回重进；碎片读不到时如实说；领取按钮改按标题右边缘定位"
+  "versionCode": 28,
+  "versionName": "3.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/nUMmxi3378",
+  "note": "v3.7 加「采集编年页坐标」：把真机整页节点坐标发回电脑端，用来把按钮位置定死"
 }
