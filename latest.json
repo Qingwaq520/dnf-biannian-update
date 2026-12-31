@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/6oQ3QlPik9",
-  "note": "v2.4：修复没进 DNF助手时误点自己界面；启动后核对前台应用并重试"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/Je4nQrisjz",
+  "note": "v2.5：执行时实时显示「正在执行 12s · 当前在做什么」，结束显示已完成/已中止与用时"
 }
