@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/pGCbmCh7yA",
-  "note": "v2.3：不用建机器人也能被电脑端看到运行日志（公共通道，账号名已隐藏）"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/6oQ3QlPik9",
+  "note": "v2.4：修复没进 DNF助手时误点自己界面；启动后核对前台应用并重试"
 }
