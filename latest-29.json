@@ -1,0 +1,6 @@
+{
+  "versionCode": 29,
+  "versionName": "3.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/rlnjTMHL96",
+  "note": "v3.8 编年页加载慢：点入口后最多等 15 秒，不再误判「没进去」把还在加载的页按返回掉"
+}
