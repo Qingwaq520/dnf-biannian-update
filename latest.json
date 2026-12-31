@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/nUMmxi3378",
-  "note": "v3.7 加「采集编年页坐标」：把真机整页节点坐标发回电脑端，用来把按钮位置定死"
+  "versionCode": 29,
+  "versionName": "3.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/rlnjTMHL96",
+  "note": "v3.8 编年页加载慢：点入口后最多等 15 秒，不再误判「没进去」把还在加载的页按返回掉"
 }
