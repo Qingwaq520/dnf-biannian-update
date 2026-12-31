@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/8vkYi8kNio",
-  "note": "v2.2：运行过程更实时上报（2.5秒一段）、开始时也发一条；工具里新增「复制日志」"
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/pGCbmCh7yA",
+  "note": "v2.3：不用建机器人也能被电脑端看到运行日志（公共通道，账号名已隐藏）"
 }
