@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/ymS8ZvPL0m",
-  "note": "v2.1：更新检查加版本号探测，主清单被缓存住也能立刻发现新版"
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/8vkYi8kNio",
+  "note": "v2.2：运行过程更实时上报（2.5秒一段）、开始时也发一条；工具里新增「复制日志」"
 }
