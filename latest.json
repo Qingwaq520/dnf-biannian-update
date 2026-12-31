@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/x8LL2ihD06",
-  "note": "v3.4：修领取为 0 的死结（认出标题后不再整轮退出）"
+  "versionCode": 26,
+  "versionName": "3.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/ZAki3Nt2oN",
+  "note": "v3.5 用顶部「碎片」数核对到底领到没有；只认真实任务标题，已领完的行不再乱点"
 }
