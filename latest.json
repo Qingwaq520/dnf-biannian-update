@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/1TuzCD4ypV",
-  "note": "v2.9：加「停止」按钮，执行中随时中断并显示 已停止+用时"
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/VLIZekJ1I2",
+  "note": "v3.0：加「本地安装包」，更新包存在 App 目录，可在里面随时重装、也能清空旧包"
 }
