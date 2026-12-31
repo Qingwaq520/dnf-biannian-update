@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/Je4nQrisjz",
-  "note": "v2.5：执行时实时显示「正在执行 12s · 当前在做什么」，结束显示已完成/已中止与用时"
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/7D3fH4DdAa",
+  "note": "v2.6：领取/去完成按钮是图片没文字，改成按任务标题认、点右边那个按钮；不再认错自己界面；切号会下滑/点头像再找"
 }
