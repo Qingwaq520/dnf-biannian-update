@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/ErMOTgjxjn",
-  "note": "v1.9：界面重做——卡片分组、顶部一行看全状态、结果反馈放在执行按钮下方（20字以内）"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/hvwKVVOVWN",
+  "note": "v2.0：修复检查更新读不到最新版（改用国内可达源 + 多源取最高版）"
 }
