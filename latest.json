@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/rlnjTMHL96",
-  "note": "v3.8 编年页加载慢：点入口后最多等 15 秒，不再误判「没进去」把还在加载的页按返回掉"
+  "versionCode": 30,
+  "versionName": "3.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/SCxjgNBVnE",
+  "note": "v3.9 「自动采集编年页」：程序自己进编年页采坐标；去完成跳走回不来时改从首页重进"
 }
