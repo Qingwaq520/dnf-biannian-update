@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/7D3fH4DdAa",
-  "note": "v2.6：领取/去完成按钮是图片没文字，改成按任务标题认、点右边那个按钮；不再认错自己界面；切号会下滑/点头像再找"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/j9j3SrizAl",
+  "note": "v2.7：切号走「我的 → 右上角齿轮设置 → 第二个账号」，认不到按钮就按位置点齿轮"
 }
