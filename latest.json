@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/hvwKVVOVWN",
-  "note": "v2.0：修复检查更新读不到最新版（改用国内可达源 + 多源取最高版）"
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/ymS8ZvPL0m",
+  "note": "v2.1：更新检查加版本号探测，主清单被缓存住也能立刻发现新版"
 }
