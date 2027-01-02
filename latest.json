@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/PUUu6jeqeT",
-  "note": "v5.0 整页采集：倒计时 6 秒后把每个节点的类名、可点、坐标、尺寸、文字全部采下分片发出"
+  "versionCode": 42,
+  "versionName": "5.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/Kq9R8EnMBt",
+  "note": "v5.1 任务清单会往下翻屏扫完再滚回顶部，屏幕外的任务不再漏；领奖励和做任务时找不到按钮也会自动往下翻三屏"
 }
