@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/gPzjhpGX0C",
-  "note": "v4.9 回编年页不再按系统返回键，改点页面内返回箭头/回首页点入口，不再把 DNF助手 退出；任务清单标题只认带汉字的"
+  "versionCode": 41,
+  "versionName": "5.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/PUUu6jeqeT",
+  "note": "v5.0 整页采集：倒计时 6 秒后把每个节点的类名、可点、坐标、尺寸、文字全部采下分片发出"
 }
