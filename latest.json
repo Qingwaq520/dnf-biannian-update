@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/FCdv4Hm6Se",
-  "note": "v4.7 新增今天任务清单逐行识别、软件与页面识别、解绑弹窗自动取消"
+  "versionCode": 40,
+  "versionName": "4.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/gPzjhpGX0C",
+  "note": "v4.9 回编年页不再按系统返回键，改点页面内返回箭头/回首页点入口，不再把 DNF助手 退出；任务清单标题只认带汉字的"
 }
