@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/itVCtz8qpV",
-  "note": "v4.3 每次点领取后立刻复核这行有没有变成已领取，点了没变就偏移再点；任务上限从 4 提到 7；碎片读取加调试日志"
+  "versionCode": 35,
+  "versionName": "4.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/c2RHgw1dHf",
+  "note": "v4.4 录屏实测：点领取会先弹奖励确认领取再弹获得奖励，必须依次点确认、知道了才算领到；领完再补领一轮"
 }
