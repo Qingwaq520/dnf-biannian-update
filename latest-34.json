@@ -1,0 +1,6 @@
+{
+  "versionCode": 34,
+  "versionName": "4.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/itVCtz8qpV",
+  "note": "v4.3 每次点领取后立刻复核这行有没有变成已领取，点了没变就偏移再点；任务上限从 4 提到 7；碎片读取加调试日志"
+}
